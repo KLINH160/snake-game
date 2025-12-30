@@ -1,0 +1,17 @@
+.vs/
+*.exe
+*.obj
+*.pdb
+*.user
+*.suo
+*.log
+*.ipch
+*.db
+*.cache
+*.ilk
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
